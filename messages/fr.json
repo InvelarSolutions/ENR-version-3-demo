@@ -1,0 +1,783 @@
+{
+  "metadata": {
+    "title": "ENR LUX - Votre Partenaire Énergie Solaire au Luxembourg",
+    "description": "Solutions d'énergie renouvelable au Luxembourg. Panneaux solaires, pompes à chaleur et efficacité énergétique. Devis gratuit."
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "about": "À propos",
+    "calculator": "Calculateur",
+    "news": "Actualités",
+    "contact": "Contact",
+    "getQuote": "Devis Gratuit"
+  },
+  "hero": {
+    "title": "Votre Partenaire Luxembourgeois pour l'Énergie Solaire",
+    "subtitle": "Solutions d'énergie renouvelable sur mesure pour votre maison au Luxembourg",
+    "cta": "Obtenir un Devis Gratuit",
+    "secondaryCta": "Calculer Mes Économies"
+  },
+  "valueProps": {
+    "title": "Pourquoi Choisir ENR LUX",
+    "local": {
+      "title": "Expertise Locale",
+      "description": "Équipe 100% luxembourgeoise avec une connaissance approfondie du marché local"
+    },
+    "subsidies": {
+      "title": "Subventions Klimabonus",
+      "description": "Nous vous aidons à maximiser les aides gouvernementales disponibles"
+    },
+    "guarantee": {
+      "title": "Garantie ROI 10 Ans",
+      "description": "Retour sur investissement garanti avec un suivi personnalisé"
+    }
+  },
+  "services": {
+    "title": "Nos Services",
+    "subtitle": "Solutions énergétiques complètes pour votre maison",
+    "solar": {
+      "title": "Panneaux Solaires",
+      "description": "Installation de panneaux photovoltaïques haute performance"
+    },
+    "heatPump": {
+      "title": "Pompes à Chaleur",
+      "description": "Chauffage et climatisation écoénergétiques"
+    },
+    "microInverter": {
+      "title": "Micro-onduleurs",
+      "description": "Optimisation de la production solaire par panneau"
+    },
+    "waterHeater": {
+      "title": "Chauffe-eau Thermodynamique",
+      "description": "Production d'eau chaude économique et écologique"
+    },
+    "evCharging": {
+      "title": "Bornes de Recharge VE",
+      "description": "Solutions de recharge pour véhicules électriques"
+    },
+    "carport": {
+      "title": "Carports Solaires",
+      "description": "Abris voiture producteurs d'énergie"
+    },
+    "insulation": {
+      "title": "Isolation Extérieure",
+      "description": "Amélioration de l'efficacité thermique de votre habitat"
+    },
+    "learnMore": "En savoir plus",
+    "getQuote": "Demander un Devis"
+  },
+  "howItWorks": {
+    "title": "Comment Ça Marche",
+    "subtitle": "Un processus simple en 4 étapes",
+    "step1": {
+      "title": "Consultation Gratuite",
+      "description": "Évaluation de votre site et analyse de vos besoins"
+    },
+    "step2": {
+      "title": "Proposition Personnalisée",
+      "description": "Devis détaillé avec calcul des économies et subventions"
+    },
+    "step3": {
+      "title": "Installation Professionnelle",
+      "description": "Mise en place par nos techniciens certifiés"
+    },
+    "step4": {
+      "title": "Suivi & Monitoring",
+      "description": "Accompagnement continu et surveillance de performance"
+    }
+  },
+  "testimonials": {
+    "title": "Ce Que Disent Nos Clients",
+    "subtitle": "Rejoignez plus de 500 foyers luxembourgeois satisfaits",
+    "cta": "Voir Plus d'Avis"
+  },
+  "certifications": {
+    "title": "Certifié & Reconnu",
+    "subtitle": "Des partenariats de confiance pour une qualité garantie"
+  },
+  "cta": {
+    "title": "Prêt à Réduire Vos Factures d'Énergie?",
+    "subtitle": "Obtenez votre devis personnalisé gratuitement",
+    "calculator": "Calculer Mes Économies",
+    "quote": "Demander un Devis"
+  },
+  "footer": {
+    "tagline": "Votre partenaire énergie renouvelable au Luxembourg",
+    "quickLinks": "Liens Rapides",
+    "contact": "Contact",
+    "hours": "Lun-Ven: 8h-18h",
+    "followUs": "Suivez-nous",
+    "copyright": "© {year} ENR LUX. Tous droits réservés.",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions Générales",
+    "cookies": "Politique de Cookies"
+  },
+  "about": {
+    "title": "À Propos d'ENR LUX",
+    "subtitle": "Vos Experts Locaux en Énergie depuis Luxembourg",
+    "mission": {
+      "title": "Notre Mission",
+      "content": "ENR LUX s'engage à accompagner les foyers luxembourgeois dans leur transition énergétique. Nous croyons en un avenir durable où chaque maison peut contribuer à la protection de l'environnement tout en réalisant des économies significatives."
+    },
+    "whyUs": {
+      "title": "Pourquoi Nous Choisir",
+      "local": {
+        "title": "100% Luxembourgeois",
+        "description": "Entreprise locale avec une équipe dédiée au Grand-Duché"
+      },
+      "certified": {
+        "title": "Installateurs Certifiés",
+        "description": "Techniciens qualifiés et formations continues"
+      },
+      "personal": {
+        "title": "Service Personnalisé",
+        "description": "Accompagnement sur mesure pour chaque projet"
+      },
+      "support": {
+        "title": "Support 10 Ans",
+        "description": "Garantie et suivi à long terme de votre installation"
+      }
+    },
+    "commitment": {
+      "title": "Notre Engagement",
+      "environmental": "Engagement Environnemental",
+      "satisfaction": "Satisfaction Client Garantie",
+      "quality": "Standards de Qualité Élevés"
+    }
+  },
+  "calculator": {
+    "title": "Calculateur d'Économies Solaires",
+    "subtitle": "Estimez vos économies potentielles avec l'énergie solaire",
+    "inputs": {
+      "bill": "Facture mensuelle d'électricité (€)",
+      "homeSize": "Surface habitable (m²)",
+      "orientation": "Orientation du toit",
+      "consumption": "Consommation mensuelle (kWh)",
+      "homeType": "Type de logement"
+    },
+    "orientations": {
+      "south": "Sud",
+      "east": "Est",
+      "west": "Ouest",
+      "north": "Nord",
+      "mixed": "Mixte"
+    },
+    "homeTypes": {
+      "house": "Maison",
+      "apartment": "Appartement"
+    },
+    "results": {
+      "title": "Vos Résultats Estimés",
+      "annualSavings": "Économies annuelles",
+      "systemSize": "Taille recommandée",
+      "installCost": "Coût d'installation",
+      "afterSubsidy": "Après subventions Klimabonus",
+      "roi": "Retour sur investissement",
+      "years": "ans",
+      "totalSavings": "Économies sur 25 ans",
+      "co2": "CO2 évité par an"
+    },
+    "cta": {
+      "title": "Obtenez un Devis Personnalisé",
+      "description": "Ces estimations sont basées sur des conditions moyennes. Contactez-nous pour une analyse détaillée.",
+      "button": "Demander Mon Devis"
+    },
+    "disclaimer": "Estimations basées sur les tarifs et conditions moyennes au Luxembourg. Les résultats réels peuvent varier."
+  },
+  "contact": {
+    "title": "Obtenez Votre Devis Gratuit",
+    "subtitle": "Discutons de vos besoins énergétiques",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse email",
+      "phone": "Numéro de téléphone",
+      "service": "Service souhaité",
+      "message": "Détails du projet",
+      "preferredContact": "Mode de contact préféré",
+      "submit": "Envoyer Ma Demande",
+      "success": "Merci! Nous vous contacterons sous 24h.",
+      "error": "Une erreur est survenue. Veuillez réessayer."
+    },
+    "services": {
+      "solar": "Panneaux Solaires",
+      "heatPump": "Pompe à Chaleur",
+      "other": "Autre"
+    },
+    "contactMethods": {
+      "email": "Email",
+      "phone": "Téléphone"
+    },
+    "info": {
+      "phone": "+352 28 38 32 91",
+      "email": "contact@enrlux.lu",
+      "hours": "Lun-Ven: 8h00-18h00",
+      "response": "Nous répondons sous 24 heures"
+    },
+    "serviceArea": {
+      "title": "Zone de Service",
+      "description": "Nous intervenons dans tout le Luxembourg"
+    },
+    "faq": {
+      "title": "Questions Fréquentes",
+      "q1": "Combien coûte une installation solaire?",
+      "a1": "Le coût varie selon la taille et la complexité. Utilisez notre calculateur pour une estimation.",
+      "q2": "Quelles sont les subventions disponibles?",
+      "a2": "Le programme Klimabonus offre des aides de 20% à 50% selon les critères.",
+      "q3": "Combien de temps dure l'installation?",
+      "a3": "Une installation résidentielle typique prend 1 à 3 jours."
+    }
+  },
+  "news": {
+    "title": "Actualités & Conseils Énergie",
+    "subtitle": "Restez informé sur l'énergie solaire au Luxembourg",
+    "featured": "À la Une",
+    "readMore": "Lire la suite",
+    "categories": {
+      "all": "Tous",
+      "solar": "Énergie Solaire",
+      "heatPumps": "Pompes à Chaleur",
+      "incentives": "Subventions",
+      "tips": "Conseils",
+      "news": "Actualités"
+    },
+    "newsletter": {
+      "title": "Restez Informé",
+      "description": "Recevez nos conseils et actualités par email",
+      "placeholder": "Votre email",
+      "button": "S'inscrire",
+      "privacy": "Nous respectons votre vie privée. Désabonnement possible à tout moment."
+    }
+  },
+  "common": {
+    "learnMore": "En savoir plus",
+    "getStarted": "Commencer",
+    "contactUs": "Nous Contacter",
+    "viewAll": "Voir tout",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue"
+  },
+  "servicePages": {
+    "solar": {
+      "meta": {
+        "title": "Installation de Panneaux Solaires Luxembourg | ENR LUX",
+        "description": "Installation professionnelle de panneaux photovoltaïques au Luxembourg. Réduisez vos factures d'énergie jusqu'à 140 000€ sur 25 ans. Devis gratuit."
+      },
+      "title": "Installation de Panneaux Solaires",
+      "subtitle": "Exploitez la puissance du soleil pour réduire vos factures d'énergie et gagner en indépendance énergétique. Notre équipe certifiée fournit des solutions photovoltaïques complètes pour les maisons luxembourgeoises.",
+      "cta": {
+        "quote": "Devis Gratuit",
+        "calculate": "Calculer les Économies"
+      },
+      "benefits": {
+        "title": "Pourquoi Choisir le Solaire?",
+        "savings": {
+          "stat": "140K€",
+          "title": "Économies Potentielles",
+          "description": "Économisez jusqu'à 140 000€ sur 25 ans sur vos factures d'énergie"
+        },
+        "autonomy": {
+          "stat": "70%",
+          "title": "Indépendance Énergétique",
+          "description": "Produisez jusqu'à 70% de vos besoins en électricité"
+        },
+        "value": {
+          "stat": "6x",
+          "title": "Meilleurs Rendements",
+          "description": "Taux de rendement 6 fois supérieurs aux comptes d'épargne traditionnels"
+        },
+        "environment": {
+          "stat": "0",
+          "title": "Zéro Émissions",
+          "description": "Générez de l'électricité sans émissions de gaz à effet de serre"
+        }
+      },
+      "howItWorks": {
+        "title": "Notre Processus en 4 Étapes",
+        "step1": {
+          "title": "Consultation Gratuite",
+          "description": "Nous évaluons votre site et analysons vos besoins énergétiques"
+        },
+        "step2": {
+          "title": "Proposition Personnalisée",
+          "description": "Recevez un devis clair et détaillé avec calcul des économies"
+        },
+        "step3": {
+          "title": "Installation Professionnelle",
+          "description": "Notre équipe certifiée installe votre système, souvent en une seule journée"
+        },
+        "step4": {
+          "title": "Suivi Continu",
+          "description": "Contrôles du système à 6 et 12 mois pour garantir des performances optimales"
+        }
+      },
+      "technical": {
+        "title": "Excellence Technique",
+        "lifespan": {
+          "title": "Durée de Vie 25-30 Ans",
+          "description": "Nos panneaux maintiennent 80% de leur capacité initiale après 20 ans"
+        },
+        "efficiency": {
+          "title": "Panneaux Haute Efficacité",
+          "description": "Dernière technologie photovoltaïque pour une production d'énergie maximale"
+        },
+        "warranty": {
+          "title": "Garantie Complète",
+          "description": "Couverture totale avec garanties fabricant et installation"
+        },
+        "monitoring": {
+          "title": "Monitoring de Performance",
+          "description": "Suivez votre production d'énergie et vos économies en temps réel"
+        }
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "certified": {
+          "title": "Installateur Agréé",
+          "description": "Installateur certifié éligible aux réductions fiscales luxembourgeoises et subventions Prime House"
+        },
+        "local": {
+          "title": "Experts Locaux",
+          "description": "Équipe 100% luxembourgeoise avec connaissance approfondie des réglementations et aides locales"
+        },
+        "support": {
+          "title": "Support 24/7",
+          "description": "Diagnostics gratuits et support continu tout au long de la vie de votre installation"
+        }
+      },
+      "finalCta": {
+        "title": "Prêt à Économiser?",
+        "subtitle": "Obtenez votre devis gratuit sans engagement aujourd'hui",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "heatPump": {
+      "meta": {
+        "title": "Installation Pompe à Chaleur Luxembourg | ENR LUX",
+        "description": "Installation professionnelle de pompes à chaleur au Luxembourg. Subventions gouvernementales jusqu'à 50% + TVA 3%. Solutions de chauffage et climatisation écoénergétiques."
+      },
+      "title": "Installation de Pompe à Chaleur",
+      "subtitle": "Réalisez des économies d'énergie significatives avec nos installations de pompes à chaleur certifiées. Bénéficiez de subventions gouvernementales couvrant jusqu'à 50% des coûts plus TVA réduite.",
+      "cta": {
+        "quote": "Devis Gratuit",
+        "calculate": "Calculer les Économies"
+      },
+      "benefits": {
+        "title": "Avantages des Pompes à Chaleur",
+        "efficiency": {
+          "stat": "300%",
+          "title": "Efficacité Énergétique",
+          "description": "Les pompes à chaleur produisent plus d'énergie qu'elles n'en consomment"
+        },
+        "savings": {
+          "stat": "50%",
+          "title": "Réduction des Factures",
+          "description": "Réduisez significativement vos coûts de chauffage par rapport aux systèmes traditionnels"
+        },
+        "subsidy": {
+          "stat": "50%",
+          "title": "Subvention Gouvernementale",
+          "description": "Jusqu'à 50% de subvention plus TVA réduite à 3% sur l'installation"
+        },
+        "comfort": {
+          "stat": "365",
+          "title": "Confort Toute l'Année",
+          "description": "Chauffage en hiver, climatisation en été avec un seul système"
+        }
+      },
+      "types": {
+        "title": "Options de Pompes à Chaleur",
+        "airToAir": {
+          "title": "Pompe à Chaleur Air-Air",
+          "description": "Fournit chauffage et climatisation pour votre maison",
+          "feature1": "Double fonction chauffage et climatisation",
+          "feature2": "Installation rapide et facile",
+          "feature3": "Idéal pour les maisons sans chauffage central"
+        },
+        "airToWater": {
+          "title": "Pompe à Chaleur Air-Eau",
+          "description": "S'intègre à votre système de chauffage existant pour une efficacité optimale",
+          "feature1": "Compatible avec radiateurs existants ou chauffage au sol",
+          "feature2": "Peut aussi chauffer votre eau sanitaire",
+          "feature3": "Meilleure efficacité pour les grandes maisons"
+        }
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "certified": {
+          "title": "Experts Certifiés",
+          "description": "Entrepreneur agréé par le gouvernement avec certification partenaire Daikin"
+        },
+        "subsidies": {
+          "title": "Assistance Subventions",
+          "description": "Nous gérons toutes les procédures administratives pour maximiser vos aides gouvernementales"
+        },
+        "support": {
+          "title": "Support Complet",
+          "description": "Suivi personnalisé de la consultation à l'installation et au-delà"
+        }
+      },
+      "finalCta": {
+        "title": "Commencez à Économiser sur le Chauffage",
+        "subtitle": "Consultation et devis gratuits avec calcul des subventions",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "microInverter": {
+      "meta": {
+        "title": "Installation Micro-onduleurs Luxembourg | ENR LUX",
+        "description": "Installation professionnelle de micro-onduleurs au Luxembourg. Sécurité renforcée, meilleures performances, monitoring individuel des panneaux. Devis gratuit."
+      },
+      "title": "Installation de Micro-onduleurs",
+      "subtitle": "Optimisez votre système d'énergie solaire avec des micro-onduleurs. Convertissez le courant continu en courant alternatif au niveau de chaque panneau pour une sécurité, des performances et un monitoring améliorés.",
+      "cta": {
+        "quote": "Devis Gratuit"
+      },
+      "benefits": {
+        "title": "Avantages des Micro-onduleurs",
+        "safety": {
+          "title": "Sécurité Renforcée",
+          "description": "Protection contre les courts-circuits avec des systèmes basse tension et déconnexion automatique en cas de dysfonctionnement"
+        },
+        "performance": {
+          "title": "Performance Optimisée",
+          "description": "Chaque panneau fonctionne indépendamment, l'ombrage d'un panneau n'affecte pas tout le système"
+        },
+        "monitoring": {
+          "title": "Monitoring Individuel",
+          "description": "Suivez les performances de chaque panneau séparément pour identifier et résoudre rapidement tout problème"
+        },
+        "reliability": {
+          "title": "Plus Grande Fiabilité",
+          "description": "Si un onduleur tombe en panne, le reste de votre système continue de produire de l'énergie"
+        }
+      },
+      "howItWorks": {
+        "title": "Comment Fonctionnent les Micro-onduleurs",
+        "description": "Contrairement aux onduleurs centraux traditionnels, les micro-onduleurs sont installés sur chaque panneau solaire, offrant une conversion d'énergie et une fiabilité système supérieures.",
+        "convert": {
+          "title": "Conversion Individuelle",
+          "description": "Chaque panneau convertit le courant continu en alternatif indépendamment à la source"
+        },
+        "optimize": {
+          "title": "Optimisation Maximale",
+          "description": "Contournez les panneaux sous-performants sans affecter la production globale du système"
+        },
+        "monitor": {
+          "title": "Monitoring en Temps Réel",
+          "description": "Suivez les performances individuelles des panneaux via notre système de monitoring"
+        }
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "expert": {
+          "title": "Installation Experte",
+          "description": "Spécialistes certifiés avec une vaste expérience d'installation de micro-onduleurs"
+        },
+        "quality": {
+          "title": "Équipement Premium",
+          "description": "Nous utilisons uniquement des marques de micro-onduleurs de haute qualité et fiables"
+        },
+        "support": {
+          "title": "Support Continu",
+          "description": "Vérification du système à 6 et 12 mois, plus support client 24/7"
+        }
+      },
+      "finalCta": {
+        "title": "Améliorez Votre Système Solaire",
+        "subtitle": "Obtenez une évaluation gratuite pour l'installation de micro-onduleurs",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "waterHeater": {
+      "meta": {
+        "title": "Chauffe-eau Thermodynamique Luxembourg | ENR LUX",
+        "description": "Économisez jusqu'à 70% sur le chauffage de l'eau avec un chauffe-eau thermodynamique. Installation professionnelle au Luxembourg. Devis gratuit."
+      },
+      "title": "Chauffe-eau Thermodynamique",
+      "subtitle": "Réduisez vos coûts de chauffage de l'eau jusqu'à 70% avec un chauffe-eau thermodynamique écologique. Extrait la chaleur de l'air pour chauffer efficacement votre eau.",
+      "cta": {
+        "quote": "Devis Gratuit"
+      },
+      "benefits": {
+        "title": "Avantages Clés",
+        "savings": {
+          "stat": "70%",
+          "title": "Économies",
+          "description": "Économisez jusqu'à 70% sur vos factures de chauffage d'eau"
+        },
+        "efficiency": {
+          "stat": "3x",
+          "title": "Haute Efficacité",
+          "description": "Produit 3 fois plus d'énergie qu'il n'en consomme"
+        },
+        "eco": {
+          "stat": "0",
+          "title": "Écologique",
+          "description": "Zéro émissions directes, utilisant la chaleur de l'air ambiant renouvelable"
+        }
+      },
+      "types": {
+        "title": "Systèmes Disponibles",
+        "compact": {
+          "title": "Système Compact/Monobloc",
+          "description": "Unité tout-en-un idéale pour les petits espaces. Installation simple avec tous les composants intégrés."
+        },
+        "split": {
+          "title": "Système Split",
+          "description": "Unités intérieure et extérieure séparées pour des options d'installation flexibles et une plus grande capacité."
+        }
+      },
+      "howItWorks": {
+        "title": "Comment Ça Marche",
+        "description": "Un chauffe-eau thermodynamique fonctionne comme une pompe à chaleur, extrayant l'énergie thermique de l'air ambiant pour chauffer votre eau efficacement.",
+        "details": "Le système utilise un cycle de réfrigérant pour capter la chaleur de l'air et la transférer à votre ballon d'eau, fournissant de l'eau chaude même par températures fraîches."
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "expert": {
+          "title": "Spécialistes Certifiés",
+          "description": "Techniciens qualifiés avec suivi personnalisé tout au long de votre projet"
+        },
+        "fast": {
+          "title": "Installation Rapide",
+          "description": "Installation professionnelle réalisée en une journée"
+        },
+        "support": {
+          "title": "Évaluation Gratuite",
+          "description": "Diagnostic sans engagement et devis clairs et détaillés"
+        }
+      },
+      "finalCta": {
+        "title": "Commencez à Économiser sur l'Eau Chaude",
+        "subtitle": "Obtenez votre devis gratuit aujourd'hui",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "evCharging": {
+      "meta": {
+        "title": "Installation Borne de Recharge VE Luxembourg | ENR LUX",
+        "description": "Installation professionnelle de bornes de recharge au Luxembourg. Subvention gouvernementale jusqu'à 1 200€. Installateur certifié. Devis gratuit."
+      },
+      "title": "Installation de Borne de Recharge VE",
+      "subtitle": "Rechargez votre véhicule électrique à domicile avec une solution de recharge professionnelle. Bénéficiez de subventions gouvernementales jusqu'à 1 200€ et combinez avec des panneaux solaires pour des économies maximales.",
+      "cta": {
+        "quote": "Devis Gratuit"
+      },
+      "solutions": {
+        "title": "Solutions de Recharge",
+        "reinforced": {
+          "title": "Prise Renforcée",
+          "description": "Option économique pour la recharge nocturne",
+          "feature1": "Coût d'installation réduit",
+          "feature2": "Adapté à une utilisation occasionnelle",
+          "feature3": "Vitesse de recharge standard"
+        },
+        "station": {
+          "title": "Borne de Recharge Complète",
+          "description": "Infrastructure de recharge complète pour usage quotidien",
+          "feature1": "Vitesses de recharge plus rapides",
+          "feature2": "Fonctionnalités de recharge intelligente",
+          "feature3": "Optimal pour les utilisateurs réguliers de VE"
+        }
+      },
+      "benefits": {
+        "title": "Avantages Clés",
+        "convenience": {
+          "title": "Confort à Domicile",
+          "description": "Rechargez la nuit et réveillez-vous avec une batterie pleine chaque jour"
+        },
+        "savings": {
+          "title": "Économies",
+          "description": "La recharge à domicile coûte nettement moins que les bornes publiques"
+        },
+        "subsidy": {
+          "title": "Subvention Gouvernementale",
+          "description": "Jusqu'à 1 200€ disponibles pour l'installation d'une borne de recharge"
+        },
+        "solar": {
+          "title": "Intégration Solaire",
+          "description": "Combinez avec des panneaux solaires pour recharger votre VE avec l'énergie solaire gratuite"
+        }
+      },
+      "subsidy": {
+        "title": "Subventions Disponibles",
+        "amount": "Jusqu'à 1 200€",
+        "description": "Le Luxembourg offre une aide d'État pour soutenir l'installation d'infrastructures de recharge VE à domicile"
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "certified": {
+          "title": "Installateur Certifié",
+          "description": "Agréé par le gouvernement avec toutes les certifications requises"
+        },
+        "fast": {
+          "title": "Installation le Jour Même",
+          "description": "Installation professionnelle avec supervision de projet sur site"
+        },
+        "support": {
+          "title": "Accessibilité 24/7",
+          "description": "Évaluation diagnostique gratuite et support client continu"
+        }
+      },
+      "finalCta": {
+        "title": "Prêt à Recharger à Domicile?",
+        "subtitle": "Obtenez votre devis gratuit avec calcul des subventions",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "carport": {
+      "meta": {
+        "title": "Installation Carport Solaire Luxembourg | ENR LUX",
+        "description": "Protégez votre véhicule et produisez de l'électricité avec un carport solaire. Installation professionnelle au Luxembourg. ROI en 10 ans."
+      },
+      "title": "Installation de Carport Solaire",
+      "subtitle": "Combinez protection du véhicule et production d'énergie propre. Nos carports solaires protègent votre voiture des intempéries tout en produisant de l'électricité pour recharger votre VE ou alimenter votre maison.",
+      "cta": {
+        "quote": "Devis Gratuit"
+      },
+      "benefits": {
+        "title": "Avantages du Carport Solaire",
+        "protection": {
+          "stat": "100%",
+          "title": "Protection du Véhicule",
+          "description": "Protégez votre voiture de la pluie, grêle, neige et dommages UV"
+        },
+        "energy": {
+          "stat": "Gratuit",
+          "title": "Énergie Propre",
+          "description": "Produisez de l'électricité pour recharger votre VE ou réduire vos factures d'énergie"
+        },
+        "savings": {
+          "stat": "10 ans",
+          "title": "ROI Rapide",
+          "description": "Récupération de l'investissement en environ 10 ans"
+        },
+        "durability": {
+          "stat": "80%",
+          "title": "Longue Durée",
+          "description": "Les panneaux conservent 80% de leur capacité après 20 ans de fonctionnement"
+        }
+      },
+      "components": {
+        "title": "Ce Qui Est Inclus",
+        "panels": "Panneaux solaires photovoltaïques",
+        "inverters": "Micro-onduleurs pour conversion optimale",
+        "structure": "Structure durable en bois ou aluminium",
+        "cables": "Câbles de connexion professionnels",
+        "charger": "Borne de recharge VE optionnelle"
+      },
+      "howItWorks": {
+        "title": "Comment Ça Marche",
+        "description": "Un carport solaire fonctionne comme une installation solaire sur toit mais montée sur une structure autoportante au-dessus de votre place de parking.",
+        "point1": "Les panneaux solaires captent la lumière du soleil et la convertissent en électricité",
+        "point2": "Les micro-onduleurs convertissent le courant continu en courant alternatif utilisable",
+        "point3": "L'énergie alimente votre maison ou recharge votre véhicule électrique"
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "quality": {
+          "title": "Qualité Premium",
+          "description": "Matériaux de haute qualité et artisanat professionnel"
+        },
+        "fast": {
+          "title": "Installation Rapide",
+          "description": "Capacité d'installation le jour même avec spécialistes qualifiés"
+        },
+        "support": {
+          "title": "Support Complet",
+          "description": "Diagnostics gratuits et supervision de projet du début à la fin"
+        }
+      },
+      "finalCta": {
+        "title": "Protégez Votre Voiture, Alimentez Votre Maison",
+        "subtitle": "Obtenez votre devis gratuit pour carport solaire aujourd'hui",
+        "button": "Demander un Devis Gratuit"
+      }
+    },
+    "insulation": {
+      "meta": {
+        "title": "Isolation Extérieure Luxembourg | ENR LUX",
+        "description": "Réduisez les pertes de chaleur de 20-25% avec l'isolation extérieure. Installation professionnelle au Luxembourg. Évaluation et devis gratuits."
+      },
+      "title": "Isolation Thermique Extérieure (ITE)",
+      "subtitle": "Améliorez l'efficacité thermique de votre maison et réduisez vos factures d'énergie jusqu'à 25%. Nos solutions d'isolation extérieure améliorent le confort sans réduire l'espace habitable intérieur.",
+      "cta": {
+        "quote": "Devis Gratuit"
+      },
+      "benefits": {
+        "title": "Avantages de l'Isolation",
+        "savings": {
+          "stat": "25%",
+          "title": "Économies d'Énergie",
+          "description": "Réduisez vos factures d'énergie jusqu'à 25%"
+        },
+        "comfort": {
+          "stat": "365",
+          "title": "Confort Toute l'Année",
+          "description": "Meilleure régulation de la température en toutes saisons"
+        },
+        "durability": {
+          "stat": "20+",
+          "title": "Années de Protection",
+          "description": "Matériaux durables avec excellente longévité"
+        }
+      },
+      "howItWorks": {
+        "title": "Notre Processus",
+        "description": "L'isolation extérieure consiste à appliquer des matériaux isolants à l'extérieur de vos murs, puis à finir avec un enduit protecteur.",
+        "assessment": {
+          "title": "Évaluation du Site",
+          "description": "Nous évaluons votre propriété et recommandons la meilleure solution d'isolation"
+        },
+        "installation": {
+          "title": "Installation Professionnelle",
+          "description": "Notre équipe installe le système d'isolation avec un minimum de perturbation"
+        },
+        "finish": {
+          "title": "Finition de Qualité",
+          "description": "Un enduit protecteur est appliqué pour la durabilité et l'esthétique"
+        }
+      },
+      "advantages": {
+        "title": "Pourquoi l'Isolation Extérieure?",
+        "noSpace": {
+          "title": "Pas de Perte d'Espace Intérieur",
+          "description": "Contrairement à l'isolation intérieure, l'ITE ne réduit pas votre surface habitable"
+        },
+        "thermal": {
+          "title": "Élimination des Ponts Thermiques",
+          "description": "L'isolation continue empêche les points froids et les pertes de chaleur"
+        },
+        "aesthetic": {
+          "title": "Rafraîchissez Votre Façade",
+          "description": "Donnez un nouveau look à votre maison tout en améliorant l'efficacité"
+        },
+        "value": {
+          "title": "Augmentez la Valeur Immobilière",
+          "description": "Une meilleure classe énergétique rend votre maison plus attractive pour les acheteurs"
+        }
+      },
+      "whyUs": {
+        "title": "Pourquoi Choisir ENR LUX?",
+        "certified": {
+          "title": "Experts Certifiés",
+          "description": "Spécialistes qualifiés avec désignation d'artisan bâtiment passif"
+        },
+        "fast": {
+          "title": "Installation Efficace",
+          "description": "Perturbation minimisée avec gestion de projet professionnelle"
+        },
+        "warranty": {
+          "title": "Couverture Garantie",
+          "description": "Garantie complète sur les matériaux et la main-d'œuvre"
+        }
+      },
+      "finalCta": {
+        "title": "Améliorez l'Efficacité de Votre Maison",
+        "subtitle": "Obtenez votre évaluation d'isolation gratuite",
+        "button": "Demander un Devis Gratuit"
+      }
+    }
+  }
+}

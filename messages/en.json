@@ -1,0 +1,783 @@
+{
+  "metadata": {
+    "title": "ENR LUX - Your Solar Energy Partner in Luxembourg",
+    "description": "Renewable energy solutions in Luxembourg. Solar panels, heat pumps and energy efficiency. Free quote."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About",
+    "calculator": "Calculator",
+    "news": "News",
+    "contact": "Contact",
+    "getQuote": "Free Quote"
+  },
+  "hero": {
+    "title": "Your Luxembourg Partner for Solar Energy",
+    "subtitle": "Custom renewable energy solutions for your Luxembourg home",
+    "cta": "Get Free Quote",
+    "secondaryCta": "Calculate My Savings"
+  },
+  "valueProps": {
+    "title": "Why Choose ENR LUX",
+    "local": {
+      "title": "Local Expertise",
+      "description": "100% Luxembourg-based team with deep local market knowledge"
+    },
+    "subsidies": {
+      "title": "Klimabonus Subsidies",
+      "description": "We help you maximize available government incentives"
+    },
+    "guarantee": {
+      "title": "10-Year ROI Guarantee",
+      "description": "Guaranteed return on investment with personalized support"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Complete energy solutions for your home",
+    "solar": {
+      "title": "Solar Panels",
+      "description": "High-performance photovoltaic panel installation"
+    },
+    "heatPump": {
+      "title": "Heat Pumps",
+      "description": "Energy-efficient heating and cooling"
+    },
+    "microInverter": {
+      "title": "Micro-Inverters",
+      "description": "Per-panel solar production optimization"
+    },
+    "waterHeater": {
+      "title": "Thermodynamic Water Heater",
+      "description": "Economical and eco-friendly hot water production"
+    },
+    "evCharging": {
+      "title": "EV Charging Stations",
+      "description": "Electric vehicle charging solutions"
+    },
+    "carport": {
+      "title": "Solar Carports",
+      "description": "Energy-producing car shelters"
+    },
+    "insulation": {
+      "title": "Exterior Insulation",
+      "description": "Improve your home's thermal efficiency"
+    },
+    "learnMore": "Learn more",
+    "getQuote": "Request Quote"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "A simple 4-step process",
+    "step1": {
+      "title": "Free Consultation",
+      "description": "Site assessment and needs analysis"
+    },
+    "step2": {
+      "title": "Custom Proposal",
+      "description": "Detailed quote with savings and subsidy calculations"
+    },
+    "step3": {
+      "title": "Professional Installation",
+      "description": "Setup by our certified technicians"
+    },
+    "step4": {
+      "title": "Ongoing Support",
+      "description": "Continuous monitoring and performance tracking"
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "subtitle": "Join over 500 satisfied Luxembourg households",
+    "cta": "See More Reviews"
+  },
+  "certifications": {
+    "title": "Certified & Trusted",
+    "subtitle": "Trusted partnerships for guaranteed quality"
+  },
+  "cta": {
+    "title": "Ready to Reduce Your Energy Bills?",
+    "subtitle": "Get your personalized quote for free",
+    "calculator": "Calculate My Savings",
+    "quote": "Request Quote"
+  },
+  "footer": {
+    "tagline": "Your renewable energy partner in Luxembourg",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "hours": "Mon-Fri: 8am-6pm",
+    "followUs": "Follow Us",
+    "copyright": "© {year} ENR LUX. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "cookies": "Cookie Policy"
+  },
+  "about": {
+    "title": "About ENR LUX",
+    "subtitle": "Your Local Energy Experts in Luxembourg",
+    "mission": {
+      "title": "Our Mission",
+      "content": "ENR LUX is committed to supporting Luxembourg households in their energy transition. We believe in a sustainable future where every home can contribute to environmental protection while achieving significant savings."
+    },
+    "whyUs": {
+      "title": "Why Choose Us",
+      "local": {
+        "title": "100% Luxembourg-Based",
+        "description": "Local company with a dedicated team in the Grand Duchy"
+      },
+      "certified": {
+        "title": "Certified Installers",
+        "description": "Qualified technicians with continuous training"
+      },
+      "personal": {
+        "title": "Personalized Service",
+        "description": "Tailored support for each project"
+      },
+      "support": {
+        "title": "10-Year Support",
+        "description": "Long-term warranty and monitoring of your installation"
+      }
+    },
+    "commitment": {
+      "title": "Our Commitment",
+      "environmental": "Environmental Commitment",
+      "satisfaction": "Guaranteed Customer Satisfaction",
+      "quality": "High Quality Standards"
+    }
+  },
+  "calculator": {
+    "title": "Solar Savings Calculator",
+    "subtitle": "Estimate your potential savings with solar energy",
+    "inputs": {
+      "bill": "Monthly electricity bill (€)",
+      "homeSize": "Home size (m²)",
+      "orientation": "Roof orientation",
+      "consumption": "Monthly consumption (kWh)",
+      "homeType": "Home type"
+    },
+    "orientations": {
+      "south": "South",
+      "east": "East",
+      "west": "West",
+      "north": "North",
+      "mixed": "Mixed"
+    },
+    "homeTypes": {
+      "house": "House",
+      "apartment": "Apartment"
+    },
+    "results": {
+      "title": "Your Estimated Results",
+      "annualSavings": "Annual savings",
+      "systemSize": "Recommended size",
+      "installCost": "Installation cost",
+      "afterSubsidy": "After Klimabonus subsidies",
+      "roi": "Return on investment",
+      "years": "years",
+      "totalSavings": "25-year savings",
+      "co2": "CO2 prevented per year"
+    },
+    "cta": {
+      "title": "Get a Personalized Quote",
+      "description": "These estimates are based on average conditions. Contact us for a detailed analysis.",
+      "button": "Request My Quote"
+    },
+    "disclaimer": "Estimates based on average Luxembourg rates and conditions. Actual results may vary."
+  },
+  "contact": {
+    "title": "Get Your Free Quote",
+    "subtitle": "Let's discuss your energy needs",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "service": "Service of interest",
+      "message": "Project details",
+      "preferredContact": "Preferred contact method",
+      "submit": "Send My Request",
+      "success": "Thank you! We'll contact you within 24 hours.",
+      "error": "An error occurred. Please try again."
+    },
+    "services": {
+      "solar": "Solar Panels",
+      "heatPump": "Heat Pump",
+      "other": "Other"
+    },
+    "contactMethods": {
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "info": {
+      "phone": "+352 28 38 32 91",
+      "email": "contact@enrlux.lu",
+      "hours": "Mon-Fri: 8:00am-6:00pm",
+      "response": "We respond within 24 hours"
+    },
+    "serviceArea": {
+      "title": "Service Area",
+      "description": "We serve all of Luxembourg"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "How much does a solar installation cost?",
+      "a1": "Cost varies by size and complexity. Use our calculator for an estimate.",
+      "q2": "What subsidies are available?",
+      "a2": "The Klimabonus program offers 20% to 50% subsidies depending on criteria.",
+      "q3": "How long does installation take?",
+      "a3": "A typical residential installation takes 1 to 3 days."
+    }
+  },
+  "news": {
+    "title": "Energy News & Tips",
+    "subtitle": "Stay informed about solar energy in Luxembourg",
+    "featured": "Featured",
+    "readMore": "Read more",
+    "categories": {
+      "all": "All",
+      "solar": "Solar Energy",
+      "heatPumps": "Heat Pumps",
+      "incentives": "Incentives",
+      "tips": "Tips",
+      "news": "News"
+    },
+    "newsletter": {
+      "title": "Stay Informed",
+      "description": "Get our tips and news by email",
+      "placeholder": "Your email",
+      "button": "Subscribe",
+      "privacy": "We respect your privacy. Unsubscribe anytime."
+    }
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "getStarted": "Get Started",
+    "contactUs": "Contact Us",
+    "viewAll": "View all",
+    "loading": "Loading...",
+    "error": "An error occurred"
+  },
+  "servicePages": {
+    "solar": {
+      "meta": {
+        "title": "Solar Panel Installation Luxembourg | ENR LUX",
+        "description": "Professional photovoltaic panel installation in Luxembourg. Reduce your energy bills by up to €140,000 over 25 years. Free quote available."
+      },
+      "title": "Solar Panel Installation",
+      "subtitle": "Harness the power of the sun to reduce your energy bills and gain energy independence. Our certified team provides complete photovoltaic solutions for Luxembourg homes.",
+      "cta": {
+        "quote": "Get Free Quote",
+        "calculate": "Calculate Savings"
+      },
+      "benefits": {
+        "title": "Why Choose Solar Panels?",
+        "savings": {
+          "stat": "€140K",
+          "title": "Potential Savings",
+          "description": "Save up to €140,000 over 25 years on your energy bills"
+        },
+        "autonomy": {
+          "stat": "70%",
+          "title": "Energy Independence",
+          "description": "Produce up to 70% of your own electricity needs"
+        },
+        "value": {
+          "stat": "6x",
+          "title": "Better Returns",
+          "description": "Return rates 6 times higher than traditional savings accounts"
+        },
+        "environment": {
+          "stat": "0",
+          "title": "Zero Emissions",
+          "description": "Generate electricity without greenhouse gas emissions"
+        }
+      },
+      "howItWorks": {
+        "title": "Our 4-Step Process",
+        "step1": {
+          "title": "Free Consultation",
+          "description": "We assess your site and analyze your energy needs"
+        },
+        "step2": {
+          "title": "Custom Proposal",
+          "description": "Receive a clear, detailed quote with savings calculations"
+        },
+        "step3": {
+          "title": "Professional Installation",
+          "description": "Our certified team installs your system, often in just one day"
+        },
+        "step4": {
+          "title": "Ongoing Monitoring",
+          "description": "System checks at 6 and 12 months to ensure optimal performance"
+        }
+      },
+      "technical": {
+        "title": "Technical Excellence",
+        "lifespan": {
+          "title": "25-30 Year Lifespan",
+          "description": "Our panels maintain 80% of their initial production capacity after 20 years"
+        },
+        "efficiency": {
+          "title": "High Efficiency Panels",
+          "description": "Latest photovoltaic technology for maximum energy production"
+        },
+        "warranty": {
+          "title": "Comprehensive Warranty",
+          "description": "Full coverage with manufacturer and installation guarantees"
+        },
+        "monitoring": {
+          "title": "Performance Monitoring",
+          "description": "Track your energy production and savings in real-time"
+        }
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "certified": {
+          "title": "Government-Approved Installer",
+          "description": "Certified installer eligible for Luxembourg tax reductions and Prime House subsidies"
+        },
+        "local": {
+          "title": "Local Experts",
+          "description": "100% Luxembourg-based team with deep knowledge of local regulations and incentives"
+        },
+        "support": {
+          "title": "24/7 Support",
+          "description": "Free diagnostics and continuous support throughout your installation's lifetime"
+        }
+      },
+      "finalCta": {
+        "title": "Ready to Start Saving?",
+        "subtitle": "Get your free, no-obligation quote today",
+        "button": "Request Free Quote"
+      }
+    },
+    "heatPump": {
+      "meta": {
+        "title": "Heat Pump Installation Luxembourg | ENR LUX",
+        "description": "Professional heat pump installation in Luxembourg. Government subsidies up to 50% + 3% VAT. Energy-efficient heating and cooling solutions."
+      },
+      "title": "Heat Pump Installation",
+      "subtitle": "Experience significant energy savings with our certified heat pump installations. Benefit from government subsidies covering up to 50% of costs plus reduced VAT.",
+      "cta": {
+        "quote": "Get Free Quote",
+        "calculate": "Calculate Savings"
+      },
+      "benefits": {
+        "title": "Heat Pump Advantages",
+        "efficiency": {
+          "stat": "300%",
+          "title": "Energy Efficiency",
+          "description": "Heat pumps produce more energy than they consume"
+        },
+        "savings": {
+          "stat": "50%",
+          "title": "Bill Reduction",
+          "description": "Significantly reduce your heating costs compared to traditional systems"
+        },
+        "subsidy": {
+          "stat": "50%",
+          "title": "Government Subsidy",
+          "description": "Up to 50% subsidy plus reduced 3% VAT on installation"
+        },
+        "comfort": {
+          "stat": "365",
+          "title": "Year-Round Comfort",
+          "description": "Heating in winter, cooling in summer with one system"
+        }
+      },
+      "types": {
+        "title": "Heat Pump Options",
+        "airToAir": {
+          "title": "Air-to-Air Heat Pump",
+          "description": "Provides both heating and air conditioning for your home",
+          "feature1": "Dual heating and cooling function",
+          "feature2": "Quick and easy installation",
+          "feature3": "Ideal for homes without central heating"
+        },
+        "airToWater": {
+          "title": "Air-to-Water Heat Pump",
+          "description": "Integrates with your existing heating system for optimal efficiency",
+          "feature1": "Works with existing radiators or underfloor heating",
+          "feature2": "Can also heat your domestic water",
+          "feature3": "Higher efficiency for larger homes"
+        }
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "certified": {
+          "title": "Certified Experts",
+          "description": "Government-approved contractor with Daikin partnership certification"
+        },
+        "subsidies": {
+          "title": "Subsidy Assistance",
+          "description": "We handle all administrative procedures to maximize your government incentives"
+        },
+        "support": {
+          "title": "Complete Support",
+          "description": "Personalized follow-up from consultation through installation and beyond"
+        }
+      },
+      "finalCta": {
+        "title": "Start Saving on Heating Today",
+        "subtitle": "Free consultation and quote with subsidy calculation",
+        "button": "Request Free Quote"
+      }
+    },
+    "microInverter": {
+      "meta": {
+        "title": "Micro-Inverter Installation Luxembourg | ENR LUX",
+        "description": "Professional micro-inverter installation in Luxembourg. Enhanced safety, better performance, individual panel monitoring. Free quote."
+      },
+      "title": "Micro-Inverter Installation",
+      "subtitle": "Optimize your solar energy system with micro-inverters. Convert DC power to AC at the individual panel level for enhanced safety, performance, and monitoring.",
+      "cta": {
+        "quote": "Get Free Quote"
+      },
+      "benefits": {
+        "title": "Micro-Inverter Advantages",
+        "safety": {
+          "title": "Enhanced Safety",
+          "description": "Protection against short circuits with lower voltage systems and automatic disconnection during malfunctions"
+        },
+        "performance": {
+          "title": "Optimized Performance",
+          "description": "Each panel operates independently, so shading on one panel doesn't affect the entire system"
+        },
+        "monitoring": {
+          "title": "Individual Monitoring",
+          "description": "Track each panel's performance separately to quickly identify and resolve any issues"
+        },
+        "reliability": {
+          "title": "Greater Reliability",
+          "description": "If one inverter fails, the rest of your system continues producing energy"
+        }
+      },
+      "howItWorks": {
+        "title": "How Micro-Inverters Work",
+        "description": "Unlike traditional central inverters, micro-inverters are installed on each solar panel, providing superior energy conversion and system reliability.",
+        "convert": {
+          "title": "Individual Conversion",
+          "description": "Each panel converts DC to AC power independently at the source"
+        },
+        "optimize": {
+          "title": "Maximum Optimization",
+          "description": "Bypass underperforming panels without affecting overall system output"
+        },
+        "monitor": {
+          "title": "Real-Time Monitoring",
+          "description": "Track individual panel performance through our monitoring system"
+        }
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "expert": {
+          "title": "Expert Installation",
+          "description": "Certified specialists with extensive micro-inverter installation experience"
+        },
+        "quality": {
+          "title": "Premium Equipment",
+          "description": "We use only high-quality, reliable micro-inverter brands"
+        },
+        "support": {
+          "title": "Ongoing Support",
+          "description": "System verification at 6 and 12 months, plus 24/7 customer support"
+        }
+      },
+      "finalCta": {
+        "title": "Upgrade Your Solar System",
+        "subtitle": "Get a free assessment for micro-inverter installation",
+        "button": "Request Free Quote"
+      }
+    },
+    "waterHeater": {
+      "meta": {
+        "title": "Thermodynamic Water Heater Luxembourg | ENR LUX",
+        "description": "Save up to 70% on water heating costs with a thermodynamic water heater. Professional installation in Luxembourg. Free quote."
+      },
+      "title": "Thermodynamic Water Heater",
+      "subtitle": "Reduce your water heating costs by up to 70% with an eco-friendly thermodynamic water heater. Extract heat from the air to efficiently heat your water.",
+      "cta": {
+        "quote": "Get Free Quote"
+      },
+      "benefits": {
+        "title": "Key Benefits",
+        "savings": {
+          "stat": "70%",
+          "title": "Cost Savings",
+          "description": "Save up to 70% on your water heating bills"
+        },
+        "efficiency": {
+          "stat": "3x",
+          "title": "High Efficiency",
+          "description": "Produces 3 times more energy than it consumes"
+        },
+        "eco": {
+          "stat": "0",
+          "title": "Eco-Friendly",
+          "description": "Zero direct emissions, using renewable ambient air heat"
+        }
+      },
+      "types": {
+        "title": "Available Systems",
+        "compact": {
+          "title": "Compact/Monobloc System",
+          "description": "All-in-one unit ideal for smaller spaces. Simple installation with all components integrated."
+        },
+        "split": {
+          "title": "Split System",
+          "description": "Separate indoor and outdoor units for flexible installation options and higher capacity."
+        }
+      },
+      "howItWorks": {
+        "title": "How It Works",
+        "description": "A thermodynamic water heater operates like a heat pump, extracting thermal energy from the surrounding air to heat your water efficiently.",
+        "details": "The system uses a refrigerant cycle to capture heat from the air and transfer it to your water tank, providing hot water even in cooler temperatures."
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "expert": {
+          "title": "Certified Specialists",
+          "description": "Qualified technicians with personalized follow-up throughout your project"
+        },
+        "fast": {
+          "title": "Quick Installation",
+          "description": "Professional installation completed within one day"
+        },
+        "support": {
+          "title": "Free Assessment",
+          "description": "No-obligation diagnostic and clear, detailed quotes"
+        }
+      },
+      "finalCta": {
+        "title": "Start Saving on Hot Water",
+        "subtitle": "Get your free quote today",
+        "button": "Request Free Quote"
+      }
+    },
+    "evCharging": {
+      "meta": {
+        "title": "EV Charging Station Installation Luxembourg | ENR LUX",
+        "description": "Professional EV charging station installation in Luxembourg. Up to €1,200 government subsidy. Certified installer. Free quote."
+      },
+      "title": "EV Charging Station Installation",
+      "subtitle": "Charge your electric vehicle at home with a professional charging solution. Benefit from government subsidies up to €1,200 and combine with solar panels for maximum savings.",
+      "cta": {
+        "quote": "Get Free Quote"
+      },
+      "solutions": {
+        "title": "Charging Solutions",
+        "reinforced": {
+          "title": "Reinforced Outlet",
+          "description": "Budget-friendly option for overnight charging",
+          "feature1": "Lower installation cost",
+          "feature2": "Suitable for occasional use",
+          "feature3": "Standard charging speed"
+        },
+        "station": {
+          "title": "Full Charging Station",
+          "description": "Complete charging infrastructure for daily use",
+          "feature1": "Faster charging speeds",
+          "feature2": "Smart charging features",
+          "feature3": "Optimal for regular EV users"
+        }
+      },
+      "benefits": {
+        "title": "Key Benefits",
+        "convenience": {
+          "title": "Home Convenience",
+          "description": "Charge overnight and wake up with a full battery every day"
+        },
+        "savings": {
+          "title": "Cost Savings",
+          "description": "Home charging costs significantly less than public stations"
+        },
+        "subsidy": {
+          "title": "Government Subsidy",
+          "description": "Up to €1,200 available for charging station installation"
+        },
+        "solar": {
+          "title": "Solar Integration",
+          "description": "Combine with solar panels to charge your EV with free solar energy"
+        }
+      },
+      "subsidy": {
+        "title": "Available Subsidies",
+        "amount": "Up to €1,200",
+        "description": "Luxembourg offers state aid to support EV charging infrastructure installation at home"
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "certified": {
+          "title": "Certified Installer",
+          "description": "Government-approved with all required certifications"
+        },
+        "fast": {
+          "title": "Same-Day Installation",
+          "description": "Professional installation with on-site project supervision"
+        },
+        "support": {
+          "title": "24/7 Accessibility",
+          "description": "Free diagnostic assessment and ongoing customer support"
+        }
+      },
+      "finalCta": {
+        "title": "Ready to Charge at Home?",
+        "subtitle": "Get your free quote with subsidy calculation",
+        "button": "Request Free Quote"
+      }
+    },
+    "carport": {
+      "meta": {
+        "title": "Solar Carport Installation Luxembourg | ENR LUX",
+        "description": "Protect your vehicle and generate electricity with a solar carport. Professional installation in Luxembourg. ROI within 10 years."
+      },
+      "title": "Solar Carport Installation",
+      "subtitle": "Combine vehicle protection with clean energy generation. Our solar carports shield your car from the elements while producing electricity to charge your EV or power your home.",
+      "cta": {
+        "quote": "Get Free Quote"
+      },
+      "benefits": {
+        "title": "Solar Carport Benefits",
+        "protection": {
+          "stat": "100%",
+          "title": "Vehicle Protection",
+          "description": "Shield your car from rain, hail, snow, and UV damage"
+        },
+        "energy": {
+          "stat": "Free",
+          "title": "Clean Energy",
+          "description": "Generate electricity to charge your EV or reduce home energy bills"
+        },
+        "savings": {
+          "stat": "10yr",
+          "title": "Quick ROI",
+          "description": "Investment recovery within approximately 10 years"
+        },
+        "durability": {
+          "stat": "80%",
+          "title": "Long-Lasting",
+          "description": "Panels retain 80% capacity after 20 years of operation"
+        }
+      },
+      "components": {
+        "title": "What's Included",
+        "panels": "Photovoltaic solar panels",
+        "inverters": "Micro-inverters for optimal conversion",
+        "structure": "Durable wood or aluminum framework",
+        "cables": "Professional connection cables",
+        "charger": "Optional EV charging station"
+      },
+      "howItWorks": {
+        "title": "How It Works",
+        "description": "A solar carport functions like a rooftop solar installation but mounted on a freestanding structure over your parking space.",
+        "point1": "Solar panels capture sunlight and convert it to electricity",
+        "point2": "Micro-inverters convert DC power to usable AC power",
+        "point3": "Energy powers your home or charges your electric vehicle"
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "quality": {
+          "title": "Premium Quality",
+          "description": "High-quality materials and professional craftsmanship"
+        },
+        "fast": {
+          "title": "Quick Installation",
+          "description": "Same-day installation capability with qualified specialists"
+        },
+        "support": {
+          "title": "Complete Support",
+          "description": "Free diagnostics and project supervision from start to finish"
+        }
+      },
+      "finalCta": {
+        "title": "Protect Your Car, Power Your Home",
+        "subtitle": "Get your free solar carport quote today",
+        "button": "Request Free Quote"
+      }
+    },
+    "insulation": {
+      "meta": {
+        "title": "Exterior Insulation Luxembourg | ENR LUX",
+        "description": "Reduce heat loss by 20-25% with exterior insulation. Professional installation in Luxembourg. Free assessment and quote."
+      },
+      "title": "Exterior Insulation (ITE)",
+      "subtitle": "Improve your home's thermal efficiency and reduce energy bills by up to 25%. Our exterior insulation solutions enhance comfort without reducing interior living space.",
+      "cta": {
+        "quote": "Get Free Quote"
+      },
+      "benefits": {
+        "title": "Insulation Benefits",
+        "savings": {
+          "stat": "25%",
+          "title": "Energy Savings",
+          "description": "Reduce your energy bills by up to 25%"
+        },
+        "comfort": {
+          "stat": "365",
+          "title": "Year-Round Comfort",
+          "description": "Better temperature regulation in all seasons"
+        },
+        "durability": {
+          "stat": "20+",
+          "title": "Years of Protection",
+          "description": "Long-lasting materials with excellent durability"
+        }
+      },
+      "howItWorks": {
+        "title": "Our Process",
+        "description": "Exterior insulation involves applying insulating materials to the outside of your walls, then finishing with a protective render.",
+        "assessment": {
+          "title": "Site Assessment",
+          "description": "We evaluate your property and recommend the best insulation solution"
+        },
+        "installation": {
+          "title": "Professional Installation",
+          "description": "Our team installs the insulation system with minimal disruption"
+        },
+        "finish": {
+          "title": "Quality Finish",
+          "description": "A protective render is applied for durability and aesthetics"
+        }
+      },
+      "advantages": {
+        "title": "Why Exterior Insulation?",
+        "noSpace": {
+          "title": "No Interior Space Loss",
+          "description": "Unlike internal insulation, ITE doesn't reduce your living area"
+        },
+        "thermal": {
+          "title": "Eliminate Thermal Bridges",
+          "description": "Continuous insulation prevents cold spots and heat loss"
+        },
+        "aesthetic": {
+          "title": "Refresh Your Facade",
+          "description": "Give your home a new look while improving efficiency"
+        },
+        "value": {
+          "title": "Increase Property Value",
+          "description": "Better energy rating makes your home more attractive to buyers"
+        }
+      },
+      "whyUs": {
+        "title": "Why Choose ENR LUX?",
+        "certified": {
+          "title": "Certified Experts",
+          "description": "Qualified specialists with passive building craftsman designation"
+        },
+        "fast": {
+          "title": "Efficient Installation",
+          "description": "Minimized disruption with professional project management"
+        },
+        "warranty": {
+          "title": "Warranty Coverage",
+          "description": "Full warranty on materials and workmanship"
+        }
+      },
+      "finalCta": {
+        "title": "Improve Your Home's Efficiency",
+        "subtitle": "Get your free insulation assessment",
+        "button": "Request Free Quote"
+      }
+    }
+  }
+}
